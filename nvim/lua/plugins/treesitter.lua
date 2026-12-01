@@ -4,8 +4,10 @@ return {
     ensure_installed = {
       "css",
       "dockerfile",
+      "eex",
       "elixir",
       "go",
+      "heex",
       "html",
       "java",
       "javascript",
