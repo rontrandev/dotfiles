@@ -5,8 +5,6 @@ return {
       "ansible-language-server",
       "ansible-lint",
       "css-lsp",
-      "dexter",
-      "elixir-ls",
       "emmet-language-server",
       "gopls",
       "html-lsp",
